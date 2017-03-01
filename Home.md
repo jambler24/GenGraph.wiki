@@ -28,13 +28,40 @@ At least one of the following:
 ```
 seq_name        aln_name        seq_path        annotation_path
 H37Rv           seq0        <path to fasta file>        <path to annotation gff/NA>
-CDC1551           seq1        <path to fasta file>        <path to annotation gff/NA>
+CDC1551         seq1        <path to fasta file>        <path to annotation gff/NA>
+F11             seq2        <path to fasta file>        <path to annotation gff/NA>
 ```
+- The column `seq_name` is any name used to identify an isolate.
+- The column `aln_name` always contains seq(x) where x starts at 0 and increases.
+- The column `seq_path` is the absolute path to the genome fasta file.
+- The column `annotation_path` is _EITHER_ the absolute path to the annotation file in off format _OR_ the string NA if no annotation file is available or needed.
 
 ##Basic usage
-
-
+To create a genome graph:
+```
+python ./gengraph.py make_genome_graph --seq_file <sequence_input_file.txt> --out_file_name <file name>
+```
 
 ##Tools
 
+###Extract original sequence
+Creates a fasta file for the isolate requested from the genome graph. 
+```
+python ./gengraph.py extract_fasta_file --graph_file <graph.xml> --isolate <isolate required> --out_file_name <file name for fasta>
+```
+###Extract region
+Extract a region of a sequence for an isolate (For example to return the sequence of a gene).
+```
+python ./gengraph.py extract_region --graph_file <graph.xml> --isolate <isolate required> --extract_sequence_range <start position> <stop position>
+```
 ###Extract pan-transcriptome
+Generates a pan-transriptome in fasta format using the annotations provided in the sequence file. A .csv file is also created containing genes identified to be homologous. 
+```
+python ./gengraph.py extract_pan_transcriptome --graph_file <graph.xml> --seq_file <sequence_input_file.txt> --out_file_name <prefix for output files>
+```
+##Under development
+
+- Creating a [Docker](https://www.docker.com) image
+- Ancestral genome extraction
+- Generating a consensus sequence from raw reads
+
