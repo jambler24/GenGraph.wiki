@@ -16,9 +16,9 @@ A Whole genome alignment tool
 Specifically, progressiveMauve.
 
 At least one of the following:
-[MAFFT](http://mafft.cbrc.jp/alignment/software/)
-[Clustal Omega](http://www.clustal.org/omega/)
-[Muscle](http://drive5.com/muscle/)
+- [MAFFT](http://mafft.cbrc.jp/alignment/software/)
+- [Clustal Omega](http://www.clustal.org/omega/)
+- [Muscle](http://drive5.com/muscle/)
 
 ##Setup
 1. Open GenGraph.py with a text editor / IDE of choice
