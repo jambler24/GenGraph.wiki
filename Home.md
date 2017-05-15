@@ -63,7 +63,7 @@ python ./gengraph.py extract_pan_transcriptome --graph_file <graph.xml> --seq_fi
 ### Ancestral genome extraction
 Generates a hypothetical ancestral genome and adds the path to the genome graph. The ancestral genome can then be extracted as a fasta file.
 ```
-python ./gengraph.py
+python ./gengraph.py extract_ancesteral_genome --out_file_name <prefix for output files> --graph_file <graph.xml>
 ```
 
 ## Under development
