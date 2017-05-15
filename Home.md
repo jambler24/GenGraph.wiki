@@ -7,7 +7,7 @@ Please follow the project to receive a notification on launch.
 
 [NetworkX](https://networkx.github.io/documentation/development/install.html)
 
-If pip is installed, simply:
+If [pip](https://pypi.python.org/pypi/pip) is installed, simply:
 ```
 pip install networkx
 ```
@@ -20,7 +20,7 @@ At least one of the following:
 - [Clustal Omega](http://www.clustal.org/omega/)
 - [Muscle](http://drive5.com/muscle/)
 
-##Setup
+## Setup
 1. Open GenGraph.py with a text editor / IDE of choice
 2. If the aligners are not installed globally, insert the absolute paths to the installed alignment tools in their respective variables in the section starting at line 23.
 3. Set the default local multiple sequence aligner on line 36.
@@ -36,32 +36,38 @@ F11             seq2        <path to fasta file>        <path to annotation gff/
 - The column `seq_path` is the absolute path to the genome fasta file.
 - The column `annotation_path` is _EITHER_ the absolute path to the annotation file in off format _OR_ the string NA if no annotation file is available or needed.
 
-##Basic usage
+## Basic usage
 To create a genome graph:
 ```
 python ./gengraph.py make_genome_graph --seq_file <sequence_input_file.txt> --out_file_name <file name>
 ```
 
-##Tools
+## Tools
 
-###Extract original sequence
+### Extract original sequence
 Creates a fasta file for the isolate requested from the genome graph. 
 ```
 python ./gengraph.py extract_fasta_file --graph_file <graph.xml> --isolate <isolate required> --out_file_name <file name for fasta>
 ```
-###Extract region
+### Extract region
 Extract a region of a sequence for an isolate (For example to return the sequence of a gene).
 ```
 python ./gengraph.py extract_region --graph_file <graph.xml> --isolate <isolate required> --extract_sequence_range <start position> <stop position>
 ```
-###Extract pan-transcriptome
+### Extract pan-transcriptome
 Generates a pan-transriptome in fasta format using the annotations provided in the sequence file. A .csv file is also created containing genes identified to be homologous. 
 ```
 python ./gengraph.py extract_pan_transcriptome --graph_file <graph.xml> --seq_file <sequence_input_file.txt> --out_file_name <prefix for output files>
 ```
-##Under development
+
+### Ancestral genome extraction
+Generates a hypothetical ancestral genome and adds the path to the genome graph. The ancestral genome can then be extracted as a fasta file.
+```
+python ./gengraph.py
+```
+
+## Under development
 
 - Creating a [Docker](https://www.docker.com) image
-- Ancestral genome extraction
 - Generating a consensus sequence from raw reads
-
+- Read mapping to the genome graph
