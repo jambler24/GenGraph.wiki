@@ -16,7 +16,7 @@ A Whole genome alignment tool
 Specifically, progressiveMauve.
 
 At least one of the following:
-- [MAFFT](http://mafft.cbrc.jp/alignment/software/)
+- [MAFFT](http://mafft.cbrc.jp/alignment/software/) (Recommended)
 - [Clustal Omega](http://www.clustal.org/omega/)
 - [Muscle](http://drive5.com/muscle/)
 
