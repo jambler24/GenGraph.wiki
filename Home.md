@@ -34,7 +34,7 @@ F11             seq2        <path to fasta file>        <path to annotation gff/
 - The column `seq_name` is any name used to identify an isolate.
 - The column `aln_name` always contains seq(x) where x starts at 0 and increases.
 - The column `seq_path` is the absolute path to the genome fasta file.
-- The column `annotation_path` is _EITHER_ the absolute path to the annotation file in off format _OR_ the string NA if no annotation file is available or needed.
+- The column `annotation_path` is _EITHER_ the absolute path to the annotation file in gff format _OR_ the string NA if no annotation file is available or needed.
 
 ## Basic usage
 To create a genome graph:
