@@ -67,7 +67,5 @@ python ./gengraph.py extract_ancesteral_genome --out_file_name <prefix for outpu
 ```
 
 ## Under development
-
-- Creating a [Docker](https://www.docker.com) image
 - Generating a consensus sequence from raw reads
 - Read mapping to the genome graph
