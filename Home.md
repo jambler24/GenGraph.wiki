@@ -2,6 +2,7 @@
 
 Please follow the project to receive a notification on launch. 
 
+Newly updated to Python3 and NetworkX 2.3.
 
 ## Requirements
 
