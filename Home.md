@@ -5,11 +5,11 @@ Please follow the project to receive a notification on launch.
 
 ## Requirements
 
-[NetworkX 1.9.1](https://networkx.github.io/documentation/development/install.html) (Migration to NetworkX 2.0 to occur soon, as they are not compatible)
+[NetworkX 2.3](https://pypi.org/project/networkx/2.3/)
 
 If [pip](https://pypi.python.org/pypi/pip) is installed, simply:
 ```
-pip install networkx==1.9.1
+pip install networkx
 ```
 A Whole genome alignment tool
 [Mauve](http://darlinglab.org/mauve/mauve.html)
