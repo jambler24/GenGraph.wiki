@@ -42,6 +42,11 @@ To create a genome graph:
 python ./gengraph.py make_genome_graph --seq_file <sequence_input_file.txt> --out_file_name <file name>
 ```
 
+To import a genome graph in python:
+```
+graph_obj = import_gg_graph(<path_to_GG_xml_file>)
+```
+
 ## Tools
 
 ### Extract original sequence
