@@ -10,7 +10,7 @@ Newly updated to Python3 and NetworkX 2.3.
 
 If [pip](https://pypi.python.org/pypi/pip) is installed, simply:
 ```
-pip install networkx
+pip install GenGraph
 ```
 A Whole genome alignment tool
 [Mauve](http://darlinglab.org/mauve/mauve.html)
@@ -22,6 +22,7 @@ At least one of the following:
 - [Muscle](http://drive5.com/muscle/)
 
 ## Setup
+(This needs updating)
 1. Open GenGraph.py with a text editor / IDE of choice
 2. If the aligners are not installed globally, insert the absolute paths to the installed alignment tools in their respective variables in the section starting at line 23.
 3. Set the default local multiple sequence aligner on line 36.
