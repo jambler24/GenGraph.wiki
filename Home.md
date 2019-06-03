@@ -31,6 +31,11 @@ pip install GenGraph
 
 ### To run gengraphTool.py
 
+Download gengraphTool.py file either by cloning the repository or downloading the .zip file.
+
+```
+python3 gengraphTool.py <tool> <commands>
+```
 
 ## Basic usage
 ### To create a genome graph:
