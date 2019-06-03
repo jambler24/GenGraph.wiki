@@ -7,6 +7,18 @@ All methods available to NetworkX MultiDiGraph are also available.
 graph_obj = import_gg_graph(<path_to_GG_xml_file>)
 ```
 
+## To retrieve a list fo the sequences in the GenGraph object
+```
+gg_object.ids()
+```
+
+### Example use: 
+```
+>>> graph_obj = import_gg_graph('./3Genomes.xml')
+>>> print(graph_obj.ids())
+['H37Rv', 'H37Ra', 'W-148']
+```
+
 ## To retrieve a sequence string from the graph
 ```
 gg_object.get_sequence(region_start, region_stop, seq_name)
@@ -30,6 +42,5 @@ Extract the subgraph representing the MTB carB gene.
 ```
 >>> carB_subgraph = mtb_gg_object.get_region_subgraph(1557101, 1560448, 'H37Rv')
 ```
-
 
 
