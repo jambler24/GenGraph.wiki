@@ -2,8 +2,10 @@
 
 All methods available to NetworkX MultiDiGraph are also available. 
 
-This includes 
-
+### To import a genome graph in python:
+```
+graph_obj = import_gg_graph(<path_to_GG_xml_file>)
+```
 
 ## To retrieve a sequence string from the graph
 ```
@@ -28,7 +30,6 @@ Extract the subgraph representing the MTB carB gene.
 ```
 >>> carB_subgraph = mtb_gg_object.get_region_subgraph(1557101, 1560448, 'H37Rv')
 ```
-
 
 
 
