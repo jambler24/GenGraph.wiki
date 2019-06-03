@@ -1,1 +1,0 @@
-This is a description of the functions that make use of a genome graph. 
