@@ -2,7 +2,7 @@
 
 All methods available to NetworkX MultiDiGraph are also available. 
 
-### To import a genome graph in python:
+## To import a genome graph in python:
 ```
 graph_obj = import_gg_graph(<path_to_GG_xml_file>)
 ```
