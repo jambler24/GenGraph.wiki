@@ -10,7 +10,8 @@
 ### Before running
 When running the tool with a Docker image, there are some changes to the paths that you need to do.
 
-1. In the sequence file, the path to all genomes must become: `/genomes/<sequence_name>.fa`
+1. In the sequence file, the path to all genomes must become:   
+`/genomes/<sequence_name>.fa`
 2. The `-v` flag in the `docker run` command creates links between the data on your system to locations within the Docker image. The flag is structured:  
  `-v <local path>:<location in Docker image>`.
     1. Specify the path to the input files. This refers to the sequence file. If it is in your current directory, leave it as:  
