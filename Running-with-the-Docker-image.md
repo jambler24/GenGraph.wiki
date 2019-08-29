@@ -23,7 +23,7 @@ When running the tool with a Docker image, there are some changes to the paths t
 3. Specify the tag used when building your image. In this case, it was: `ggimage`
 
 ### The run code
-`docker run -ti -v "$PWD":/infiles -v '/local/path/to/genomes/:/genomes' ggimage make_genome_graph --seq_file sequences.txt --out_file_name run_name --out_file_path /genomes`
+`docker run -ti -v "$PWD":/infiles -v '/local/path/to/genomes/:/genomes' ggimage make_genome_graph --seq_file /infiles/sequences.txt --out_file_name run_name --out_file_path /genomes`
 
 ### Results 
 The output files (run_name.xml etc.) will be placed in the directory where the genomes were found. In this case:  
