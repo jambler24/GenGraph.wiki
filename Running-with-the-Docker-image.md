@@ -1,4 +1,9 @@
+Note: Make sure Docker is running
 
+## To use the image from Docker hub
+This will pull the latest image from Docker hub and run genome creation. 
+
+`docker run -ti -v "$PWD":/infiles -v '/local/path/to/genomes/:/genomes' jambler24/gengraph make_genome_graph --seq_file /infiles/sequences.txt --out_file_name run_name --out_file_path /genomes`
 
 ## To build the image from the DockerFile
 
